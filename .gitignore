@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# --- 가상환경 ---
+.venv/
+venv/
+env/
+
+# --- 비밀/민감 파일 ---
+.env
+cookies.json
+*.pem
+*.key
+service-account*.json
+google-credentials*.json
+
+# --- 파이프라인 산출물 ---
+output/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- 모델/캐시 ---
+.cache/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# --- HuggingFace 로컬 캐시 (혹시 모듈 옆에 떨어질 경우) ---
+hf_cache/
